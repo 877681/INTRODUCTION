@@ -1,5 +1,5 @@
 # INTRODUCTION
-## 👋 Hi there! I'm 877681
+## 👋 Hi there! I'm Aryan Tomar
 
 Welcome to my GitHub profile! I'm a **PHP Laravel Full Stack Developer** passionate about building robust, scalable, and user-friendly web applications. Whether you're here to collaborate, browse my work, or just say hello, I'm glad you stopped by!
 
